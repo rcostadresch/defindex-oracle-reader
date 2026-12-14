@@ -1,0 +1,32 @@
+[package]
+name = "defindex-oracle-reader"
+version = "0.1.0"
+edition = "2021"
+description = "The SEP-40 oracle path of PaltaLabs' DeFindex RWA strategy, as a standalone contract"
+license = "GPL-3.0-only"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+# The pins of paltalabs/the-strategists at c1de134.
+[dependencies]
+soroban-sdk = "=25.3.1"
+defindex-strategy-core = "=0.3.0"
+sep-40-oracle = "=1.4.0"
+
+[dev-dependencies]
+soroban-sdk = { version = "=25.3.1", features = ["testutils"] }
+sep-40-oracle = { version = "=1.4.0", features = ["testutils"] }
+
+# Copied from paltalabs/the-strategists.
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+debug-assertions = false
+panic = "abort"
+codegen-units = 1
+lto = true

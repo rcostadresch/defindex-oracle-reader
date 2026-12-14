@@ -1,0 +1,13 @@
+/target/
+**/test_snapshots/
+
+# Stellar CLI local identities and config
+.stellar/
+.soroban/
+
+# Secrets
+.env
+.env.*
+*.key
+
+.DS_Store
