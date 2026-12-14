@@ -7,7 +7,8 @@ values tokenized treasuries at their SEP-40 oracle NAV. This contract runs that 
 without the strategy, so it can read any SEP-40 feed. It holds no funds and has no admin.
 
 It exists to show that a production DeFindex strategy can price a token from a third-party feed.
-[TESTNET.md](./TESTNET.md) records it reading a Strata vault's share price.
+[MAINNET.md](./MAINNET.md) records it reading a Strata vault's share price, and
+[TESTNET.md](./TESTNET.md) the rehearsal.
 
 ## Rules
 
