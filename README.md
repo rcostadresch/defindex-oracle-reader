@@ -1,8 +1,10 @@
 # DeFindex Oracle Reader
 
-PaltaLabs' DeFindex RWA strategy values tokenized treasuries at their SEP-40 oracle NAV. This
-contract runs that valuation code without the strategy, so it can read any SEP-40 feed. It holds
-no funds and has no admin.
+[PaltaLabs'](https://github.com/paltalabs) [DeFindex](https://github.com/paltalabs/defindex) RWA
+strategy,
+[`stablebond-wrapper-strategy`](https://github.com/paltalabs/the-strategists/tree/c1de13430f07c68a1e7d898bf4b777cd45de9cfe/contracts/stablebond-wrapper-strategy),
+values tokenized treasuries at their SEP-40 oracle NAV. This contract runs that valuation code
+without the strategy, so it can read any SEP-40 feed. It holds no funds and has no admin.
 
 It exists to show that a production DeFindex strategy can price a token from a third-party feed.
 [TESTNET.md](./TESTNET.md) records it reading a Strata vault's share price.
@@ -19,4 +21,5 @@ It exists to show that a production DeFindex strategy can price a token from a t
 ## Licence
 
 PaltaLabs' code is MIT ([LICENSE-PALTALABS](./LICENSE-PALTALABS)). The contract links
-`defindex-strategy-core`, which is GPL-3.0, so this repository is GPL-3.0.
+[`defindex-strategy-core`](https://crates.io/crates/defindex-strategy-core), which is GPL-3.0, so
+this repository is GPL-3.0.
